@@ -48,7 +48,7 @@ SQL queries from basic SELECTs to JOINs and aggregations on a sample store datab
 ## Languages
 
 - 🇧🇷 Portuguese — Native
-- 🇮🇹 Italian — Basic
+- 🇮🇹 Italian — Intermediate
 - 🇺🇸 English — Intermediate
 - 🇫🇷 French — Basic
 
