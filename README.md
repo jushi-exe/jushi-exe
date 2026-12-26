@@ -4,9 +4,9 @@
 
 # Julie Campanholi
 
-Data Science Student | Data Analysis | Python | SQL | Power BI
+Data Analytics Student | Data Analysis | Python | SQL | Power BI
 
-Data Science student at **UNINTER**, based in Florianópolis, SC 🇧🇷.
+Data Analytics student at **Cruzeiro do Sul Virtual**, based in Florianópolis, SC 🇧🇷.
 I enjoy turning raw data into clear insights and dashboards, and I'm currently looking for an **internship** in data.
 
 ---
